@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>CPG Compliance Bot — Demo Reports</title>
+<style>
+:root {
+  --bg: #0b0b0d; --bg-elev: #141417; --bg-elev-2: #1a1a1f;
+  --border: #26262b; --border-strong: #34343c;
+  --text: #ededee; --text-dim: #a1a1a8; --text-mute: #6b6b75;
+  --accent: #a78bfa;
+  --green: #34d399; --green-bg: rgba(52,211,153,.08); --green-border: rgba(52,211,153,.25);
+  --yellow: #fbbf24; --yellow-bg: rgba(251,191,36,.08); --yellow-border: rgba(251,191,36,.25);
+  --red: #f87171; --red-bg: rgba(248,113,113,.08); --red-border: rgba(248,113,113,.25);
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg:#fafafa; --bg-elev:#fff; --bg-elev-2:#f4f4f5;
+    --border:#e4e4e7; --border-strong:#d4d4d8;
+    --text:#18181b; --text-dim:#52525b; --text-mute:#71717a; --accent:#7c3aed; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+  Roboto, system-ui, sans-serif; font-size: 15px; line-height: 1.6;
+  color: var(--text); background: var(--bg); -webkit-font-smoothing: antialiased; }
+.mono { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Consolas, monospace; }
+.container { max-width: 880px; margin: 0 auto; padding: 64px 24px 96px; }
+.eyebrow { font-size: 12px; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+h1 { font-size: 36px; line-height: 1.15; letter-spacing: -.025em; font-weight: 700;
+  margin: 0 0 16px; }
+.lede { color: var(--text-dim); font-size: 16px; margin: 0 0 8px; max-width: 60ch; }
+.repo-link { color: var(--accent); text-decoration: none; font-size: 14px; }
+.repo-link:hover { text-decoration: underline; }
+.cards { display: grid; gap: 14px; margin-top: 40px; }
+a.card { display: block; text-decoration: none; color: inherit;
+  background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: 12px; padding: 22px 24px; transition: border-color .15s, transform .15s; }
+a.card:hover { border-color: var(--border-strong); transform: translateY(-1px); }
+.card-top { display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; margin-bottom: 6px; }
+.card-title { font-weight: 600; font-size: 16px; }
+.badge { display: inline-block; padding: 4px 12px; border-radius: 20px;
+  font-size: 12px; font-weight: 600; letter-spacing: .03em;
+  font-family: ui-monospace, Consolas, monospace; }
+.badge.GO { background: var(--green-bg); color: var(--green); border: 1px solid var(--green-border); }
+.badge.NO_GO { background: var(--red-bg); color: var(--red); border: 1px solid var(--red-border); }
+.badge.HUMAN_REVIEW { background: var(--yellow-bg); color: var(--yellow); border: 1px solid var(--yellow-border); }
+.card-desc { color: var(--text-mute); font-size: 14px; margin: 0; }
+footer { margin-top: 56px; color: var(--text-mute); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="eyebrow">CPG Compliance Bot</div>
+  <h1>Multi-agent promo compliance review</h1>
+  <p class="lede">Parallel FTC, retailer, and brand checks feeding a deterministic
+  synthesizer. Each promotion gets a <span class="mono">GO</span> /
+  <span class="mono">NO_GO</span> / <span class="mono">HUMAN_REVIEW</span> verdict
+  with citations and a per-agent audit trail.</p>
+  <a class="repo-link" href="https://github.com/Raynan00/CPG-compliance-bot">github.com/Raynan00/CPG-compliance-bot →</a>
+
+  <div class="cards">
+    <a class="card" href="promo_1/report.html">
+      <div class="card-top">
+        <span class="card-title">promo_1 — clean Pringles / Walmart promo</span>
+        <span class="badge GO">GO</span>
+      </div>
+      <p class="card-desc">All three agents pass with high confidence. The happy path.</p>
+    </a>
+    <a class="card" href="promo_2/report.html">
+      <div class="card-top">
+        <span class="card-title">promo_2 — bogus health claim + fake was/now price</span>
+        <span class="badge NO_GO">NO_GO</span>
+      </div>
+      <p class="card-desc">FTC, retailer, and brand each return blockers. Hard stop.</p>
+    </a>
+    <a class="card" href="promo_3/report.html">
+      <div class="card-top">
+        <span class="card-title">promo_3 — borderline influencer campaign</span>
+        <span class="badge HUMAN_REVIEW">HUMAN_REVIEW</span>
+      </div>
+      <p class="card-desc">All three agents land uncertain in consensus. The
+      synthesizer surfaces the cumulative-uncertainty conflict instead of
+      papering over it — the state-handoff demo.</p>
+    </a>
+  </div>
+
+  <footer>Built on LangGraph + Claude. Reports rendered offline; open the
+  borderline case for the centerpiece.</footer>
+</div>
+</body>
+</html>
