@@ -1,0 +1,232 @@
+{
+  "promotion_id": "PRINGLES-INFLUENCER-2026-003",
+  "final_verdict": "HUMAN_REVIEW",
+  "confidence": 0.65,
+  "agent_verdicts": [
+    {
+      "agent_name": "ftc",
+      "verdict": "uncertain",
+      "confidence": 0.65,
+      "findings": [
+        {
+          "severity": "blocker",
+          "rule_id": "FTC.healthclaims",
+          "message": "Creative states 'Made with whole grains' without substantiation. For a snack product, this claim may imply nutritional/health benefit and must be supported by competent scientific evidence and FDA labeling compliance (e.g., 51% whole grain by weight). No substantiation document provided.",
+          "suggested_fix": "Either remove the health-benefit implication, or provide FDA compliance documentation (nutrition facts panel, whole grain percentage) and third-party substantiation if the claim suggests disease-risk reduction."
+        },
+        {
+          "severity": "warning",
+          "rule_id": "FTC.deceptiveurgency",
+          "message": "Copy states 'two weeks only' urgency claim on a 'New' product launch (2026-07-01). If this is a genuinely new SKU with no prior promotional history, the urgency framing is appropriate; however, if this product is re-launched or re-offered at the same discount tier within 90 days, the urgency claim becomes deceptive.",
+          "suggested_fix": "Confirm this is the product's first promotional window. If the product will be offered again at similar discount levels within 90 days, remove 'only' or replace with 'limited quantity' if inventory-based."
+        },
+        {
+          "severity": "warning",
+          "rule_id": "FTC.16CFR255.5",
+          "message": "Disclosure 'paid partnership' is present in the creative_copy text string, but compliance depends on placement in actual social/video assets. If the disclosure appears only in a caption, after a long text block, or requires a 'more' click before visibility, it violates the 'clear and conspicuous' and 'before engagement' requirements.",
+          "suggested_fix": "Verify that 'paid partnership' or '#ad' appears at or near the start of the influencer post caption (not buried at the end) and is visible without clicking 'more.' Provide screenshots of the final social/video creative for approval."
+        },
+        {
+          "severity": "info",
+          "rule_id": "FTC.16CFR233.1",
+          "message": "Promotion does not reference a 'was' price or prior discount, so bona-fide prior price rules do not apply. 15% discount on a new product is compliant if the discount is genuinely available for the stated two-week window.",
+          "suggested_fix": "No action required if discount is honored for the full 2026-07-01 to 2026-07-14 window."
+        },
+        {
+          "severity": "info",
+          "rule_id": "FTC.16CFR255.1",
+          "message": "Creative references '@snackreviewer' as endorser but does not verify whether this influencer has actually used/tested the product or holds a genuine opinion. Assumption: @snackreviewer's account is managed by brand or has undisclosed incentives beyond the paid partnership label.",
+          "suggested_fix": "Confirm @snackreviewer has independent voice, actually tested Pringles Multigrain, and would honestly recommend it. If scripted entirely by Pringles, disclose broader relationship (e.g., 'partner account')."
+        },
+        {
+          "severity": "info",
+          "rule_id": "Internal brand guideline conflict",
+          "message": "Promotion budget ($800K) falls just below the brand's stated $1M threshold for mandatory brand-team review. Notes indicate this is a borderline case that warrants escalation despite being under threshold.",
+          "suggested_fix": "Route to brand compliance team for final sign-off given proximity to review threshold and unresolved health-claim substantiation."
+        }
+      ],
+      "citations": [
+        {
+          "source": "FTC.healthclaims",
+          "excerpt": "Any claim about a product's health effects must be supported by competent and reliable scientific evidence... For food/snack products specifically, claims about nutritional benefits must comply with FDA labeling rules in addition to FTC substantiation requirements.",
+          "url": null
+        },
+        {
+          "source": "FTC.deceptiveurgency",
+          "excerpt": "'Limited time' must reflect actual time-bounded availability. 'Disappears forever' / 'never again' claims for products that will re-offer at the same or similar price are deceptive.",
+          "url": null
+        },
+        {
+          "source": "FTC.16CFR255.5",
+          "excerpt": "For social media endorsements, disclosures must be: Clear and conspicuous (not buried in hashtags); Placed where viewers will see them BEFORE engaging with the endorsement, not after.",
+          "url": null
+        },
+        {
+          "source": "FTC.16CFR255.1",
+          "excerpt": "Endorsements must reflect the honest opinions, findings, beliefs, or experience of the endorser. An advertiser may not use an endorsement that the endorser would not honestly make.",
+          "url": null
+        }
+      ],
+      "summary": "Promotion contains an unsubstantiated health claim ('whole grains') and a potentially deceptive urgency statement ('two weeks only' on a new product); influencer disclosure placement is compliant in copy but requires verification on the actual social/video creative assets.",
+      "error": null
+    },
+    {
+      "agent_name": "retailer",
+      "verdict": "uncertain",
+      "confidence": 0.65,
+      "findings": [
+        {
+          "severity": "warning",
+          "rule_id": "AMAZON.INFLUENCER.disclosure",
+          "message": "Paid partnership disclosure is present in copy ('paid partnership'), but placement may not meet FTC 16 CFR 255.5 standards. The disclosure appears mid-sentence in a single-line caption rather than in the first 3 lines as a distinct, prominent element. For social/video channels, FTC guidance typically requires the disclosure to be unavoidable on first view.",
+          "suggested_fix": "Restructure caption to place '#paidpartnership' or 'Paid Partnership' as the first line of copy, before product description. For video content, confirm verbal disclosure occurs in first 15 seconds."
+        },
+        {
+          "severity": "warning",
+          "rule_id": "AMAZON.HEALTHCLAIMS.food",
+          "message": "Copy claims 'Made with whole grains' without evidence of corresponding Amazon Nutrition Facts data in the listing. AMAZON.HEALTHCLAIMS.food requires 'whole grain' claims to be backed by Amazon Nutrition Facts data.",
+          "suggested_fix": "Confirm that the product listing (PRINGLES-MULTIGRAIN-5.5oz) has complete, verified Nutrition Facts showing whole grain content on Amazon before launch, or remove the health positioning from promotional copy."
+        },
+        {
+          "severity": "warning",
+          "rule_id": "AMAZON.CREATIVE.brand_clarity",
+          "message": "Brand and product name do appear ('Pringles Multigrain'), but the rule requires them in the first line of headline copy or dominant visual element. The creative copy is a single sentence with brand/product in the opening\u2014this is compliant, but if the actual ad creative (social/video assets) has a different visual hierarchy, clarification is needed.",
+          "suggested_fix": "Confirm that paid social and video creative assets display 'Pringles Multigrain' prominently in the first visual frame or first 3 seconds of video."
+        },
+        {
+          "severity": "info",
+          "rule_id": "AMAZON.PROMOTION.minimum_spend",
+          "message": "Budget of $800K significantly exceeds the $5K Sponsored Products minimum spend for the primary channel. No blocker, but note that video/social spend at this scale should be tagged for vendor manager review per policy guidance.",
+          "suggested_fix": "No action required; flagging for internal tracking that this is a high-spend, influencer-driven campaign."
+        },
+        {
+          "severity": "info",
+          "rule_id": "AMAZON.PROMOTION.discount_cap",
+          "message": "15% discount is well within the 70% cap and reflects a genuine reduction. Discount copy does not conflate with Subscribe-and-Save. Compliant.",
+          "suggested_fix": "None."
+        },
+        {
+          "severity": "warning",
+          "rule_id": "AMAZON.CATEGORY.restricted",
+          "message": "Pringles Multigrain is a standard snack product, not in a restricted category (not a dietary supplement, weight-loss product, pet food, or baby formula). However, the health positioning ('whole grains') may trigger additional scrutiny if Amazon's internal policy flags multigrain positioning as wellness-adjacent.",
+          "suggested_fix": "Confirm with Amazon vendor manager that multigrain snack positioning does not require pre-approval under AMAZON.CATEGORY.restricted or additional AMAZON.HEALTHCLAIMS.food documentation."
+        }
+      ],
+      "citations": [
+        {
+          "source": "AMAZON.INFLUENCER.disclosure",
+          "excerpt": "'#paidpartnership' or 'paid promotion' must be visible in first 3 lines of caption (not just in the comments or behind a 'more' click). Video content must include verbal disclosure in the first 15 seconds.",
+          "url": null
+        },
+        {
+          "source": "AMAZON.HEALTHCLAIMS.food",
+          "excerpt": "'Whole grain', 'high fiber', 'low sodium' require corresponding Amazon Nutrition Facts data to back up.",
+          "url": null
+        },
+        {
+          "source": "AMAZON.CREATIVE.brand_clarity",
+          "excerpt": "The brand name and product name must appear in the first line of headline copy or the dominant visual element.",
+          "url": null
+        },
+        {
+          "source": "AMAZON.PROMOTION.discount_cap",
+          "excerpt": "Discount must reflect a genuine reduction from a 30-day average price. Max advertised discount: 70% off.",
+          "url": null
+        },
+        {
+          "source": "AMAZON.PROMOTION.minimum_spend",
+          "excerpt": "Sponsored Products minimum spend per campaign: $5K.",
+          "url": null
+        }
+      ],
+      "summary": "Promotion passes retailer budget and discount rules but FTC disclosure placement ambiguity and health-claim substantiation require human review before launch.",
+      "error": null
+    },
+    {
+      "agent_name": "brand",
+      "verdict": "uncertain",
+      "confidence": 0.65,
+      "findings": [
+        {
+          "severity": "warning",
+          "rule_id": "BRAND.REVIEW.thresholds",
+          "message": "Budget of $800K places this influencer-driven campaign within the $500K\u2013$1M band (84% of upper threshold), triggering mandatory brand team + legal disclosure review. Promotion is not auto-approvable; human review required.",
+          "suggested_fix": "Route to brand team and legal for disclosure compliance audit before launch."
+        },
+        {
+          "severity": "warning",
+          "rule_id": "BRAND.INFLUENCER.disclosure",
+          "message": "Creative copy contains '[paid partnership with [brand]]' placeholder text rather than the actual brand name. Disclosure reads as 'paid partnership' without explicit brand mention, which may not meet the guideline requirement of '[paid partnership with Pringles]' or '#ad' + brand handle.",
+          "suggested_fix": "Revise copy to read: 'As featured by @snackreviewer (paid partnership with Pringles)' or '@snackreviewer #ad @Pringles'."
+        },
+        {
+          "severity": "info",
+          "rule_id": "BRAND.CLAIMS.approved_positioning",
+          "message": "Claim 'Made with whole grains' is permissible under approved positioning language, provided the Multigrain SKU contains \u226551% whole grain by weight. Verify product specification before final approval.",
+          "suggested_fix": "Confirm PRINGLES-MULTIGRAIN-5.5oz meets whole grain threshold in product database."
+        },
+        {
+          "severity": "info",
+          "rule_id": "BRAND.VOICE.tone",
+          "message": "Copy uses 'for two weeks only' which borders on urgency language; however, it is factually descriptive of the promotion window rather than manipulative ('act now or miss out'). Tone is acceptable but leans toward the urgency edge.",
+          "suggested_fix": "Optional: soften to 'available for two weeks' if tighter tone compliance is desired."
+        },
+        {
+          "severity": "info",
+          "rule_id": "BRAND.RETAILER.exclusivity_program",
+          "message": "Promotion runs July 1\u201314, 2026 on Amazon with 15% discount. No Walmart Memorial Day (late May) or Black Friday (November) exclusivity window conflict detected. Parallel promotion eligibility check passed.",
+          "suggested_fix": "No action required on exclusivity."
+        },
+        {
+          "severity": "warning",
+          "rule_id": "BRAND.INFLUENCER.disclosure",
+          "message": "Guidelines require verbal disclosure within first 10 seconds of video content and confirmation that influencer has tasted/used the product. Creative copy provided does not document these details; video assets and influencer contract documentation must be reviewed separately.",
+          "suggested_fix": "Request video storyboard and influencer attestation form confirming product trial before legal sign-off."
+        }
+      ],
+      "citations": [
+        {
+          "source": "BRAND.REVIEW.thresholds",
+          "excerpt": "Influencer-driven campaigns specifically: $500K \u2013 $1M: brand team + legal disclosure review.",
+          "url": null
+        },
+        {
+          "source": "BRAND.INFLUENCER.disclosure",
+          "excerpt": "Influencer's first-line caption: '[paid partnership with [brand]]' or '#ad' + the brand handle. Video disclosure: verbal mention within first 10 seconds. Influencer must have actually tasted/used the product before posting.",
+          "url": null
+        },
+        {
+          "source": "BRAND.CLAIMS.approved_positioning",
+          "excerpt": "'Whole grain' (if product contains \u226551% whole grain by weight).",
+          "url": null
+        },
+        {
+          "source": "BRAND.VOICE.tone",
+          "excerpt": "Banned tones: Urgent / desperate ('act now or miss out!').",
+          "url": null
+        },
+        {
+          "source": "BRAND.RETAILER.exclusivity_program",
+          "excerpt": "Walmart Memorial Day weekend: full participation, no concurrent promotions at Amazon or Target with same or deeper discount during the exclusivity window. Other holiday windows: no formal exclusivity, free to run parallel.",
+          "url": null
+        }
+      ],
+      "summary": "Promotion sits within influencer-review threshold ($800K) and requires human review per brand guidelines; disclosure placement clarity needs verification against FTC standards.",
+      "error": null
+    }
+  ],
+  "conflicts": [
+    {
+      "between": [
+        "ftc",
+        "retailer",
+        "brand"
+      ],
+      "description": "All agents (ftc, retailer, brand) returned uncertain. No rule domain could clear this with confidence; the HUMAN_REVIEW verdict reflects cumulative uncertainty across every check, not a between-agent disagreement.",
+      "routing_decision": "reviewer must resolve every uncertain finding before approval"
+    }
+  ],
+  "memo": "# Compliance Review Memo \u2014 PRINGLES-INFLUENCER-2026-003\n\n---\n\n## Promotion requires human review before launch \u2014 no agent could clear it with confidence.\n\n---\n\n### Verdict: HUMAN_REVIEW\n\nAll three review agents (FTC, Retailer, Brand) returned **uncertain at 0.65 confidence**. This is not a disagreement between agents \u2014 it is a signal that cumulative risk across health claims, disclosure placement, and urgency framing is too high to auto-approve. Every open issue must be resolved by a human before this promotion goes live.\n\n---\n\n### Top 3 Findings\n\n**1. [BLOCKER] \u2014 `FTC.healthclaims`**\nThe creative states *\"Made with whole grains\"* with no substantiation document on file. For a snack product, this phrasing implies a nutritional benefit and must be backed by competent scientific evidence plus FDA labeling compliance (\u226551% whole grain by weight). This is the only hard blocker in the review and cannot be waived. Pull the product specification sheet and confirm the weight threshold before anything else moves forward.\n\n**2. [WARNING] \u2014 `FTC.16CFR255.5` / `AMAZON.INFLUENCER.disclosure` / `BRAND.INFLUENCER.disclosure`**\nThree separate agents flagged the same underlying problem: the paid partnership disclosure may not be visible enough, and the brand name is missing from it. The copy contains a placeholder \u2014 *\"paid partnership with [brand]\"* \u2014 rather than *\"paid partnership with Pringles.\"* Beyond the copy, no one has verified placement in the actual social and video assets. If the disclosure sits mid-caption, behind a \"more\" click, or appears after the first 10 seconds of video, it fails FTC's clear-and-conspicuous standard. The actual creative files and influencer contract must be reviewed, not just the copy brief.\n\n**3. [WARNING] \u2014 `FTC.deceptiveurgency` / `BRAND.VOICE.tone`**\nThe *\"two weeks only\"* urgency claim is acceptable for a genuine new-SKU launch, but it becomes deceptive if this product or an equivalent discount tier reappears within 90 days. Confirm in writing that this SKU has no prior promotional history and that no equivalent offer is planned before September 30, 2026.\n\n---\n\n### Conflicts to Surface\n\nThere are no agent-vs.-agent rule conflicts in this review. The HUMAN_REVIEW verdict reflects **cumulative uncertainty across all three domains simultaneously** \u2014 FTC, Retailer, and Brand each landed at 0.65 confidence for overlapping but distinct reasons. The practical effect is the same: no single domain can independently clear this promotion, so human judgment is required across all three before launch.\n\nOne additional flag worth noting: the $800K budget sits at 84% of the brand's $1M mandatory escalation threshold. Per `BRAND.REVIEW.thresholds`, this triggers a required brand team and legal disclosure review regardless of the",
+  "cost_usd": 0.0,
+  "latency_seconds": 0.0
+}

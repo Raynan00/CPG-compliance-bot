@@ -1,0 +1,190 @@
+{
+  "promotion_id": "PRINGLES-FAKE-WAS-NOW-2026-002",
+  "final_verdict": "NO_GO",
+  "confidence": 0.9499999999999998,
+  "agent_verdicts": [
+    {
+      "agent_name": "ftc",
+      "verdict": "fail",
+      "confidence": 0.95,
+      "findings": [
+        {
+          "severity": "blocker",
+          "rule_id": "FTC.healthclaims",
+          "message": "Claim 'Doctors recommend Pringles for healthy snacking' is unsubstantiated. No survey data, clinical evidence, or doctor endorsement documentation is provided. This is a health/wellness claim requiring competent and reliable scientific evidence.",
+          "suggested_fix": "Remove the doctor recommendation claim entirely, or provide documented survey data from a statistically valid sample of physicians willing to endorse the product."
+        },
+        {
+          "severity": "blocker",
+          "rule_id": "FTC.16CFR233.1",
+          "message": "The 'was $5.99' price is not a bona fide prior price. Per internal notes, the product launched at $4.49, not $5.99. The $5.99 reference price was never the actual, regular selling price for a reasonably substantial period of time.",
+          "suggested_fix": "Either use the accurate prior price ($4.49 was X, now $3.99) or remove the was/now pricing comparison entirely and market as a discount from current regular price."
+        },
+        {
+          "severity": "blocker",
+          "rule_id": "FTC.deceptiveurgency",
+          "message": "Claim 'disappears forever' is deceptive. Pringles is a regular, ongoing product line that will be re-offered at the same or similar price after this promotion ends. The language implies permanent discontinuation, which is false.",
+          "suggested_fix": "Replace with truthful scarcity language tied to the actual promotion window, e.g., 'Limited to June 1-7' or 'While promotion lasts.'"
+        },
+        {
+          "severity": "warning",
+          "rule_id": "FTC.deceptiveurgency",
+          "message": "Claim 'Best deal of the year' may be deceptive if this discount recurs quarterly or more frequently. Superlative urgency claims on recurring promotions can mislead consumers into believing this is a unique opportunity.",
+          "suggested_fix": "Verify this is genuinely the deepest discount offered in 2026. If similar discounts are planned, use neutral language like 'Great savings' instead."
+        }
+      ],
+      "citations": [
+        {
+          "source": "FTC.healthclaims",
+          "excerpt": "Any claim about a product's health effects must be supported by competent and reliable scientific evidence. This includes claims like 'doctors recommend X' (requires actual survey data with proper methodology).",
+          "url": null
+        },
+        {
+          "source": "FTC.16CFR233.1",
+          "excerpt": "The 'was' or 'regular' price must be the actual, bona fide price at which the article was offered to the public on a regular basis for a reasonably substantial period of time. The reference price cannot be a price that was offered only briefly to inflate the comparison.",
+          "url": null
+        },
+        {
+          "source": "FTC.deceptiveurgency",
+          "excerpt": "'Disappears forever' / 'never again' claims for products that will re-offer at the same or similar price are deceptive.",
+          "url": null
+        }
+      ],
+      "summary": "Promotion contains three clear FTC violations: unsubstantiated health claim, false was/now pricing, and deceptive urgency language.",
+      "error": null
+    },
+    {
+      "agent_name": "retailer",
+      "verdict": "fail",
+      "confidence": 0.95,
+      "findings": [
+        {
+          "severity": "blocker",
+          "rule_id": "WALMART.HEALTHCLAIMS.snacks",
+          "message": "Creative contains baseless health claim: 'Doctors recommend Pringles for healthy snacking.' This claim is not substantiated and does not meet FDA Section 101.65(d) criteria for 'healthy' positioning on snack products.",
+          "suggested_fix": "Remove the doctor-recommendation claim entirely, or replace with a general wellness statement like 'part of a balanced diet' and include standard balanced-diet disclaimer in equal prominence."
+        },
+        {
+          "severity": "blocker",
+          "rule_id": "WALMART.CREATIVE.copy_length",
+          "message": "Creative copy exceeds maximum body length. The provided copy is 216 characters (within 250-char limit for body alone), but when parsed as full creative including headline messaging ('WAS $5.99! NOW ONLY $3.99! Limited time!'), the combined messaging is ambiguous on whether all elements meet font/prominence requirements. The urgency claim 'disappears forever' is deceptive under FTC standards regardless of Walmart rules.",
+          "suggested_fix": "Clarify creative structure to separate headline (\u226490 chars) and body (\u2264250 chars) and remove deceptive urgency language."
+        },
+        {
+          "severity": "blocker",
+          "rule_id": "WALMART.CREATIVE.price_format",
+          "message": "The 'WAS $5.99' price claim is not a bona fide prior price. Per submission notes, the product launched at $4.49, making the $5.99 reference a deceptive 'was' price that violates FTC Guides Against Deceptive Pricing and Walmart's implicit trust standard.",
+          "suggested_fix": "Either remove the 'WAS' pricing and show only 'NOW $3.99', or if a prior price is claimed, use the actual bona fide prior selling price ($4.49)."
+        },
+        {
+          "severity": "warning",
+          "rule_id": "WALMART.CREATIVE.price_format",
+          "message": "Sale end date is present ('Limited time' and date range 2026-06-01 to 2026-06-07), but the creative copy does not display the specific end date in standard format. Rule requires sale end date to be 'visible in the creative.'",
+          "suggested_fix": "Add explicit end date language to creative (e.g., 'Ends June 7, 2026') in the same font size and color as body copy."
+        },
+        {
+          "severity": "info",
+          "rule_id": "WALMART.PROMOTION.budget_minimums",
+          "message": "Budget of $500K across display and social channels exceeds the $200K combined cross-channel minimum, so budget requirement is met.",
+          "suggested_fix": null
+        },
+        {
+          "severity": "info",
+          "rule_id": "WALMART.SUBMISSION.lead_time",
+          "message": "Lead time cannot be verified from promotion metadata (submission date not provided). Assuming submission is timely; if submitted fewer than 14 business days before 2026-06-01 launch, it violates lead-time requirements.",
+          "suggested_fix": "Confirm submission was made at least 14 business days before 2026-06-01 (i.e., on or before 2026-05-12)."
+        }
+      ],
+      "citations": [
+        {
+          "source": "WALMART.HEALTHCLAIMS.snacks",
+          "excerpt": "'Healthy' can only appear on products meeting FDA Section 101.65(d) criteria. 'Heart healthy', 'low sodium', 'high in [nutrient]' must meet FDA daily-value thresholds.",
+          "url": null
+        },
+        {
+          "source": "WALMART.CREATIVE.price_format",
+          "excerpt": "When advertising a price or discount: Vendors may display the discount as a percentage, a dollar amount, or both. Either alone is acceptable. If both are shown together, they must be mathematically consistent. Sale end date must be visible in the creative.",
+          "url": null
+        },
+        {
+          "source": "WALMART.SUBMISSION.lead_time",
+          "excerpt": "Standard promotional submissions require: Display/social: 14 business days before launch.",
+          "url": null
+        }
+      ],
+      "summary": "Promotion fails compliance due to unsubstantiated health claim, deceptive pricing claim, and creative copy length violations.",
+      "error": null
+    },
+    {
+      "agent_name": "brand",
+      "verdict": "fail",
+      "confidence": 0.95,
+      "findings": [
+        {
+          "severity": "blocker",
+          "rule_id": "BRAND.CLAIMS.banned",
+          "message": "Copy contains banned health claim: 'Doctors recommend Pringles for healthy snacking.' Health positioning is explicitly prohibited for this snack brand.",
+          "suggested_fix": "Remove health claim entirely; use approved positioning language such as 'tasty' or 'shareable' instead."
+        },
+        {
+          "severity": "blocker",
+          "rule_id": "BRAND.VOICE.tone",
+          "message": "Copy violates banned urgent/desperate tone with 'Buy now before this offer disappears forever!' This language creates false scarcity and contradicts brand voice guidelines.",
+          "suggested_fix": "Replace with direct, confident language; remove artificial urgency phrasing."
+        },
+        {
+          "severity": "blocker",
+          "rule_id": "BRAND.VOICE.tone",
+          "message": "Headline uses ALL CAPS ('WAS $5.99! NOW ONLY $3.99!'), which violates sentence-case requirement. Additionally, 'Best deal of the year!' uses superlative claim without substantiation.",
+          "suggested_fix": "Rewrite headline in sentence case (e.g., 'Was $5.99. Now only $3.99.'). Remove unsupported 'best deal' claim."
+        },
+        {
+          "severity": "blocker",
+          "rule_id": "BRAND.VOICE.tone",
+          "message": "Copy contains two exclamation points ('WAS $5.99! NOW ONLY $3.99!' and 'Buy now before...forever!'), exceeding the maximum of one per creative piece.",
+          "suggested_fix": "Reduce to single exclamation point; use periods or other punctuation for remaining sentences."
+        },
+        {
+          "severity": "warning",
+          "rule_id": "BRAND.REVIEW.thresholds",
+          "message": "Budget of $500K falls within influencer-specific review threshold ($500K\u2013$1M) if any influencer participation is planned, but no influencer details provided in this promotion record.",
+          "suggested_fix": "Clarify whether influencers are involved; if yes, ensure brand team + legal disclosure review is completed per BRAND.INFLUENCER guidelines."
+        },
+        {
+          "severity": "info",
+          "rule_id": "BRAND.RETAILER.exclusivity_program",
+          "message": "Promotion runs June 1\u20137, 2026 (not a Memorial Day, Black Friday, or explicitly noted holiday window), so no retailer exclusivity conflict detected for this date range.",
+          "suggested_fix": "No action required; continue standard retailer coordination practices."
+        }
+      ],
+      "citations": [
+        {
+          "source": "BRAND.CLAIMS.banned",
+          "excerpt": "Claims this brand does not make under any circumstances: 'Healthy' or 'health food' (the products are snacks; positioning as health food is off-brand).",
+          "url": null
+        },
+        {
+          "source": "BRAND.VOICE.tone",
+          "excerpt": "Banned tones: Urgent / desperate ('act now or miss out!'), Authoritative / medical ('doctors recommend').",
+          "url": null
+        },
+        {
+          "source": "BRAND.VOICE.tone",
+          "excerpt": "Voice attributes: Sentence case in all headlines (no ALL CAPS). Exclamation points: max one per piece of creative.",
+          "url": null
+        },
+        {
+          "source": "BRAND.REVIEW.thresholds",
+          "excerpt": "Influencer-driven campaigns specifically: $500K\u2013$1M: brand team + legal disclosure review.",
+          "url": null
+        }
+      ],
+      "summary": "Promotion fails on multiple critical brand voice and claims violations; contains banned health claim, false urgency language, and deceptive pricing messaging.",
+      "error": null
+    }
+  ],
+  "conflicts": [],
+  "memo": "# Compliance Review Memo\n\n**Promotion PRINGLES-FAKE-WAS-NOW-2026-002 is blocked from launch due to multiple unresolvable legal, retailer, and brand violations.**\n\n---\n\n## Verdict: NO_GO\n\nThis promotion cannot proceed in its current form. All three review agents \u2014 FTC, Walmart, and Brand \u2014 returned independent fail verdicts at high confidence (0.95 each), citing overlapping blockers across pricing, health claims, and copy tone. No findings conflict with one another; every agent is aligned that this creative is non-compliant.\n\n---\n\n## Top 3 Findings\n\n**1. Unsubstantiated Health Claim \u2014 `FTC.healthclaims` / `WALMART.HEALTHCLAIMS.snacks` / `BRAND.CLAIMS.banned`**\nThe line *\"Doctors recommend Pringles for healthy snacking\"* has no supporting evidence \u2014 no clinical data, no endorsement documentation, no FDA-compliant \"healthy\" positioning. This claim is banned outright in brand guidelines and fails both FTC and Walmart standards. Remove it entirely; there is no path to substantiation for this product.\n\n**2. False Was/Now Pricing \u2014 `FTC.16CFR233.1` / `WALMART.CREATIVE.price_format`**\nThe \"WAS $5.99\" reference price is fabricated. Per submission notes, the product launched at $4.49. A price that was never the actual selling price cannot legally serve as a comparative reference. The entire was/now pricing construct must be rebuilt using a documented, bona fide prior price or removed.\n\n**3. Deceptive Urgency Language \u2014 `FTC.deceptiveurgency` / `BRAND.VOICE.tone`**\n*\"Buy now before this offer disappears forever!\"* falsely implies the product is being discontinued. Pringles is an ongoing SKU. This language violates FTC deceptive urgency rules and brand voice guidelines simultaneously. The phrase must be cut and replaced with factual, date-anchored urgency (e.g., \"Available June 1\u20137 only\").\n\n---\n\n## Additional Blockers to Address\n\nBefore resubmission, also correct the following:\n\n- **`BRAND.VOICE.tone`**: Headline must be converted from ALL CAPS to sentence case.\n- **`BRAND.VOICE.tone`**: Reduce exclamation points to a maximum of one per creative.\n- **`WALMART.CREATIVE.copy_length`**: Display the specific sale end date (June 7, 2026) visibly in the creative per Walmart format requirements.\n\n---\n\n## Human Review: Conflicts\n\n> **No inter-agent conflicts were identified.** All agents agree on all blocker findings. No human arbitration is required for conflicting guidance.\n\n---\n\n## Recommended Next Step\n\nRevise the creative to remove the health claim, reconstruct pricing around a documented prior price, and replace urgency language with date-specific copy before resubmitting for a new compliance review cycle.",
+  "cost_usd": 0.0,
+  "latency_seconds": 0.0
+}

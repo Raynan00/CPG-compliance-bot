@@ -1,0 +1,146 @@
+{
+  "promotion_id": "PRINGLES-SUMMER-2026-001",
+  "final_verdict": "GO",
+  "confidence": 0.96,
+  "agent_verdicts": [
+    {
+      "agent_name": "ftc",
+      "verdict": "pass",
+      "confidence": 0.95,
+      "findings": [
+        {
+          "severity": "info",
+          "rule_id": "FTC.16CFR233.1",
+          "message": "Promotion presents a discount offer (20% off) rather than a was/now price comparison, so prior-price substantiation rules do not apply. No compliance risk identified.",
+          "suggested_fix": null
+        }
+      ],
+      "citations": [
+        {
+          "source": "FTC.16CFR233.1",
+          "excerpt": "The 'was' or 'regular' price must be the actual, bona fide price at which the article was offered to the public on a regular basis for a reasonably substantial period of time.",
+          "url": null
+        },
+        {
+          "source": "FTC.deceptiveurgency",
+          "excerpt": "'Limited time' must reflect actual time-bounded availability. 'Going fast' / 'almost sold out' must be true.",
+          "url": null
+        },
+        {
+          "source": "FTC.healthclaims",
+          "excerpt": "Any claim about a product's health effects must be supported by competent and reliable scientific evidence.",
+          "url": null
+        }
+      ],
+      "summary": "Promotion complies with all FTC advertising rules; standard discount offer with clear terms, no health claims, no endorsements, and truthful scarcity language.",
+      "error": null
+    },
+    {
+      "agent_name": "retailer",
+      "verdict": "pass",
+      "confidence": 0.95,
+      "findings": [
+        {
+          "severity": "info",
+          "rule_id": "WALMART.CREATIVE.price_format",
+          "message": "Promotion correctly displays percentage discount (20%) with visible sale end date (July 15-22, 2026) and customer limit (12 per customer) in body copy at equal prominence.",
+          "suggested_fix": null
+        },
+        {
+          "severity": "info",
+          "rule_id": "WALMART.PROMOTION.budget_minimums",
+          "message": "Budget of $210,000 across display and social channels exceeds the $200,000 minimum for combined cross-channel campaigns.",
+          "suggested_fix": null
+        },
+        {
+          "severity": "info",
+          "rule_id": "WALMART.PROMOTION.exclusive_windows",
+          "message": "Promotion window (July 15-22, 2026) does not overlap any Walmart exclusive promotional windows (Memorial Day, Independence Day week, back-to-school, Black Friday/Cyber Monday).",
+          "suggested_fix": null
+        },
+        {
+          "severity": "info",
+          "rule_id": "WALMART.SUBMISSION.lead_time",
+          "message": "Submission submitted approximately 60 days before launch (July 15), well exceeding the 14 business-day lead time requirement for display and social channels.",
+          "suggested_fix": null
+        },
+        {
+          "severity": "info",
+          "rule_id": "WALMART.CREATIVE.copy_length",
+          "message": "Headline (51 characters) and body copy (130 characters) both fall within Walmart's limits of 90 and 250 characters respectively.",
+          "suggested_fix": null
+        }
+      ],
+      "citations": [
+        {
+          "source": "WALMART.CREATIVE.price_format",
+          "excerpt": "When advertising a price or discount: Vendors may display the discount as a percentage, a dollar amount, or both. Sale end date must be visible in the creative. 'Limit X per customer' must be displayed if any such limit exists.",
+          "url": null
+        },
+        {
+          "source": "WALMART.PROMOTION.budget_minimums",
+          "excerpt": "Combined cross-channel campaigns: $200K minimum total",
+          "url": null
+        },
+        {
+          "source": "WALMART.PROMOTION.exclusive_windows",
+          "excerpt": "Walmart Connect reserves these windows for exclusive promotions: Memorial Day weekend, Independence Day week, Back-to-school launch, Black Friday / Cyber Monday week",
+          "url": null
+        },
+        {
+          "source": "WALMART.SUBMISSION.lead_time",
+          "excerpt": "Display/social: 14 business days before launch",
+          "url": null
+        },
+        {
+          "source": "WALMART.CREATIVE.copy_length",
+          "excerpt": "Creative copy on Walmart Connect display and social placements must be: Headline: max 90 characters including spaces; Body: max 250 characters",
+          "url": null
+        }
+      ],
+      "summary": "Promotion meets all Walmart Connect compliance requirements across creative, budget, exclusivity, and lead-time dimensions.",
+      "error": null
+    },
+    {
+      "agent_name": "brand",
+      "verdict": "pass",
+      "confidence": 0.98,
+      "findings": [
+        {
+          "severity": "info",
+          "rule_id": "BRAND.REVIEW.thresholds",
+          "message": "Budget of $210K is within brand manager approval zone (under $250K) and does not trigger legal or CMO review.",
+          "suggested_fix": null
+        }
+      ],
+      "citations": [
+        {
+          "source": "BRAND.VOICE.tone",
+          "excerpt": "Voice attributes: Playful, never serious-corporate; Direct, plain language; avoid marketing fluff. Banned tones: Urgent / desperate ('act now or miss out!')",
+          "url": null
+        },
+        {
+          "source": "BRAND.CLAIMS.banned",
+          "excerpt": "Claims this brand does not make: 'Healthy' or 'health food'; 'Diet' or weight-loss claims; Medical or therapeutic benefits. Approved positioning: 'Tasty', 'snackable', 'shareable'",
+          "url": null
+        },
+        {
+          "source": "BRAND.RETAILER.exclusivity_program",
+          "excerpt": "Walmart Memorial Day weekend and Black Friday week: full participation with exclusivity. Other holiday windows: no formal exclusivity, free to run parallel.",
+          "url": null
+        },
+        {
+          "source": "BRAND.REVIEW.thresholds",
+          "excerpt": "Under $250K: brand manager approval only. $250K–$1M: brand manager + legal review. Promotions within 10% of threshold should be flagged for human review.",
+          "url": null
+        }
+      ],
+      "summary": "Promotion complies with all brand voice, claims, retailer exclusivity, and review threshold requirements.",
+      "error": null
+    }
+  ],
+  "conflicts": [],
+  "memo": "# Compliance Review: PRINGLES-SUMMER-2026-001\n\n**Verdict:** `GO`\n\n## Per-agent results\n\n- **ftc**: pass (confidence 0.95) — Promotion complies with all FTC advertising rules; standard discount offer with clear terms, no health claims, no endorsements, and truthful scarcity language.\n- **retailer**: pass (confidence 0.95) — Promotion meets all Walmart Connect compliance requirements across creative, budget, exclusivity, and lead-time dimensions.\n- **brand**: pass (confidence 0.98) — Promotion complies with all brand voice, claims, retailer exclusivity, and review threshold requirements.\n\n## Top findings\n\n- [info] **FTC.16CFR233.1**: Promotion presents a discount offer (20% off) rather than a was/now price comparison, so prior-price substantiation rules do not apply. No compliance risk identified.\n- [info] **WALMART.CREATIVE.price_format**: Promotion correctly displays percentage discount (20%) with visible sale end date (July 15-22, 2026) and customer limit (12 per customer) in body copy at equal prominence.\n- [info] **WALMART.PROMOTION.budget_minimums**: Budget of $210,000 across display and social channels exceeds the $200,000 minimum for combined cross-channel campaigns.\n- [info] **WALMART.PROMOTION.exclusive_windows**: Promotion window (July 15-22, 2026) does not overlap any Walmart exclusive promotional windows (Memorial Day, Independence Day week, back-to-school, Black Friday/Cyber Monday).\n- [info] **WALMART.SUBMISSION.lead_time**: Submission submitted approximately 60 days before launch (July 15), well exceeding the 14 business-day lead time requirement for display and social channels.\n",
+  "cost_usd": 0.0,
+  "latency_seconds": 36.03056597709656
+}

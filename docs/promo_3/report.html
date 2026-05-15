@@ -1,0 +1,191 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark light"><title>Compliance Review &middot; PRINGLES-INFLUENCER-2026-003</title><style>
+:root {
+  --bg: #0a0a0b; --bg-elev: #131316; --bg-elev-2: #1a1a1f;
+  --border: #26262c; --border-strong: #34343c;
+  --text: #ededee; --text-dim: #a1a1a8; --text-mute: #6b6b75;
+  --accent: #a78bfa;
+  --green: #34d399; --green-bg: rgba(52,211,153,.08); --green-border: rgba(52,211,153,.25);
+  --blue: #60a5fa; --blue-bg: rgba(96,165,250,.08); --blue-border: rgba(96,165,250,.25);
+  --yellow: #fbbf24; --yellow-bg: rgba(251,191,36,.08); --yellow-border: rgba(251,191,36,.25);
+  --orange: #fb923c; --orange-bg: rgba(251,146,60,.08); --orange-border: rgba(251,146,60,.25);
+  --red: #f87171; --red-bg: rgba(248,113,113,.08); --red-border: rgba(248,113,113,.25);
+  --gray: #94949c; --gray-bg: rgba(148,148,156,.08); --gray-border: rgba(148,148,156,.25);
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg:#fafafa; --bg-elev:#fff; --bg-elev-2:#f4f4f5;
+    --border:#e4e4e7; --border-strong:#d4d4d8;
+    --text:#18181b; --text-dim:#52525b; --text-mute:#71717a; --accent:#7c3aed; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, system-ui, sans-serif;
+  font-size: 15px; line-height: 1.6; color: var(--text); background: var(--bg);
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  -webkit-font-smoothing: antialiased;
+}
+.mono { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Consolas, monospace;
+  font-feature-settings: 'liga' 0; }
+.container { max-width: 1080px; margin: 0 auto; padding: 56px 24px 96px; }
+
+.hero { margin-bottom: 48px; }
+.hero-eyebrow { font-size: 12px; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+.hero h1 { font-size: 38px; line-height: 1.15; letter-spacing: -.025em;
+  font-weight: 700; margin: 0 0 4px; color: var(--text); }
+.hero h1 .subtitle { font-weight: 500; color: var(--text-dim); font-size: 28px; }
+.hero-meta { display: flex; flex-wrap: wrap; gap: 16px; color: var(--text-mute);
+  font-size: 14px; margin-top: 14px; align-items: center; }
+.hero-meta span { display: inline-flex; align-items: center; gap: 6px; }
+.dot { width: 4px; height: 4px; border-radius: 50%; background: var(--text-mute);
+  display: inline-block; }
+
+.verdict-hero { display: flex; align-items: center; gap: 20px; margin-top: 28px;
+  padding: 24px 28px; background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: 12px; }
+.verdict-hero.GO { border-color: var(--green-border); background:
+  linear-gradient(180deg, var(--green-bg), var(--bg-elev) 80%); }
+.verdict-hero.NO_GO { border-color: var(--red-border); background:
+  linear-gradient(180deg, var(--red-bg), var(--bg-elev) 80%); }
+.verdict-hero.HUMAN_REVIEW { border-color: var(--yellow-border); background:
+  linear-gradient(180deg, var(--yellow-bg), var(--bg-elev) 80%); }
+.verdict-hero.INSUFFICIENT_DATA { border-color: var(--gray-border); background:
+  linear-gradient(180deg, var(--gray-bg), var(--bg-elev) 80%); }
+.verdict-icon { font-family: ui-monospace, Consolas, monospace; font-size: 32px;
+  font-weight: 700; }
+.verdict-hero.GO .verdict-icon { color: var(--green); }
+.verdict-hero.NO_GO .verdict-icon { color: var(--red); }
+.verdict-hero.HUMAN_REVIEW .verdict-icon { color: var(--yellow); }
+.verdict-hero.INSUFFICIENT_DATA .verdict-icon { color: var(--gray); }
+.verdict-text { flex: 1; }
+.verdict-name { font-size: 22px; font-weight: 600; letter-spacing: -.01em;
+  margin-bottom: 4px; }
+.verdict-conf { font-size: 13px; color: var(--text-mute); }
+
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+  margin: 32px 0 0; }
+.stat { background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: 10px; padding: 18px 20px; }
+.stat-label { font-size: 11px; font-weight: 500; color: var(--text-mute);
+  letter-spacing: .06em; text-transform: uppercase; margin-bottom: 8px; }
+.stat-value { font-size: 24px; font-weight: 600; letter-spacing: -.02em;
+  font-family: ui-monospace, Consolas, monospace; line-height: 1; }
+.stat-value.pass { color: var(--green); }
+.stat-value.fail { color: var(--red); }
+.stat-value.uncertain { color: var(--yellow); }
+.stat-meta { font-size: 12px; color: var(--text-mute); margin-top: 6px; }
+
+section { margin-top: 56px; }
+section h2 { font-size: 22px; letter-spacing: -.015em; font-weight: 600;
+  margin: 0 0 4px; display: flex; align-items: baseline; gap: 12px; }
+section h2 .count { font-size: 14px; color: var(--text-mute); font-weight: 500;
+  font-family: ui-monospace, Consolas, monospace; }
+.section-sub { font-size: 14px; color: var(--text-mute); margin: 0 0 20px; }
+
+.cards { display: flex; flex-direction: column; gap: 14px; }
+.card { background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: 10px; padding: 22px 24px; transition: border-color .15s; }
+.card:hover { border-color: var(--border-strong); }
+.card-header { display: flex; justify-content: space-between; align-items: baseline;
+  gap: 16px; margin-bottom: 10px; }
+.card-title { font-size: 16px; font-weight: 600; letter-spacing: -.005em; flex: 1;
+  text-transform: uppercase; letter-spacing: .04em; color: var(--text); }
+.card-meta { font-size: 13px; color: var(--text-mute); display: flex; gap: 10px;
+  align-items: center; flex-wrap: wrap; }
+.card-summary { color: var(--text-dim); font-size: 14px; line-height: 1.6;
+  margin: 4px 0 14px; }
+
+.tag { display: inline-block; font-size: 11px; font-weight: 600; padding: 3px 10px;
+  border-radius: 16px; letter-spacing: .04em; text-transform: uppercase;
+  font-family: 'Inter', -apple-system, sans-serif; }
+.tag.pass { background: var(--green-bg); color: var(--green);
+  border: 1px solid var(--green-border); }
+.tag.fail { background: var(--red-bg); color: var(--red);
+  border: 1px solid var(--red-border); }
+.tag.uncertain { background: var(--yellow-bg); color: var(--yellow);
+  border: 1px solid var(--yellow-border); }
+
+.section-label { font-size: 11px; font-weight: 500; color: var(--text-mute);
+  text-transform: uppercase; letter-spacing: .06em; margin: 14px 0 6px; }
+.findings { display: flex; flex-direction: column; gap: 6px; }
+.finding { font-size: 13px; color: var(--text-dim); line-height: 1.55;
+  padding: 10px 14px; border-left: 2px solid var(--border-strong);
+  border-radius: 0 6px 6px 0; background: var(--bg-elev-2); }
+.finding.blocker { border-left-color: var(--red); background: var(--red-bg); }
+.finding.warning { border-left-color: var(--yellow); background: var(--yellow-bg); }
+.finding.info { border-left-color: var(--accent); }
+.finding-meta { display: inline-block; font-size: 10px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: .05em; padding: 2px 7px;
+  border-radius: 3px; margin-right: 8px; vertical-align: middle;
+  background: rgba(255,255,255,.04); }
+.finding-rule { font-family: ui-monospace, Consolas, monospace; font-size: 11px;
+  color: var(--text-mute); margin-right: 8px; }
+.finding-fix { display: block; margin-top: 6px; font-size: 12px;
+  color: var(--text-mute); padding-left: 8px; border-left: 1px solid var(--border); }
+
+.conflict { background: var(--bg-elev); border: 1px solid var(--yellow-border);
+  border-left-width: 3px; border-radius: 8px; padding: 16px 20px; margin-bottom: 10px; }
+.conflict-between { color: var(--yellow); font-size: 12px; font-weight: 600;
+  letter-spacing: .04em; text-transform: uppercase; margin-bottom: 8px; }
+.conflict-desc { color: var(--text-dim); font-size: 14px; line-height: 1.6; }
+.conflict-routing { color: var(--text-mute); font-size: 12px; margin-top: 8px;
+  padding-top: 8px; border-top: 1px solid var(--border); }
+
+.memo { background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: 12px; padding: 32px; font-size: 14.5px; line-height: 1.75;
+  color: var(--text-dim); }
+.memo h1, .memo h2, .memo h3 { color: var(--text); letter-spacing: -.01em; }
+.memo h1 { font-size: 22px; margin: 0 0 8px; }
+.memo h2 { font-size: 17px; margin: 24px 0 8px; }
+.memo h3 { font-size: 15px; margin: 18px 0 6px; }
+.memo p { margin: 0 0 14px; }
+.memo strong { color: var(--text); font-weight: 600; }
+.memo ul, .memo ol { padding-left: 24px; margin: 0 0 14px; }
+.memo li { margin-bottom: 6px; }
+.memo hr { border: 0; border-top: 1px solid var(--border); margin: 24px 0; }
+.memo code { background: var(--bg-elev-2); padding: 2px 6px; border-radius: 4px;
+  font-size: 13px; font-family: ui-monospace, Consolas, monospace; color: var(--text); }
+
+.footer { margin-top: 80px; padding-top: 24px; border-top: 1px solid var(--border);
+  font-size: 13px; color: var(--text-mute); display: flex; flex-wrap: wrap;
+  gap: 12px 18px; }
+
+@media (max-width: 640px) {
+  .container { padding: 32px 16px 64px; }
+  .hero h1 { font-size: 28px; }
+  .hero h1 .subtitle { font-size: 20px; }
+  .stats { grid-template-columns: 1fr; }
+}
+</style></head><body><div class="container"><div class="hero"><div class="hero-eyebrow">CPG Compliance Review</div><h1>PRINGLES-INFLUENCER-2026-003</h1><div class="hero-meta"><span class="mono">3 agents</span><span class="dot"></span><span><span class="mono">0.0s</span> latency</span><span class="dot"></span><span><span class="mono">0.65</span> avg confidence</span></div><div class="verdict-hero HUMAN_REVIEW"><div class="verdict-icon mono">HOLD</div><div class="verdict-text"><div class="verdict-name">HUMAN REVIEW</div><div class="verdict-conf">Overall confidence: 0.65</div></div></div></div><div class="stats"><div class="stat"><div class="stat-label">ftc</div><div class="stat-value uncertain">uncertain</div><div class="stat-meta">confidence 0.65 &middot; 6 findings</div></div><div class="stat"><div class="stat-label">retailer</div><div class="stat-value uncertain">uncertain</div><div class="stat-meta">confidence 0.65 &middot; 6 findings</div></div><div class="stat"><div class="stat-label">brand</div><div class="stat-value uncertain">uncertain</div><div class="stat-meta">confidence 0.65 &middot; 6 findings</div></div></div><section><h2>Memo</h2><p class="section-sub">Generated by Claude Sonnet from the structured findings.</p><div class="memo"><h1>Compliance Review Memo — PRINGLES-INFLUENCER-2026-003</h1>
+
+<hr>
+
+<h2>Promotion requires human review before launch — no agent could clear it with confidence.</h2>
+
+<hr>
+
+<h3>Verdict: HUMAN_REVIEW</h3>
+
+<p>All three review agents (FTC, Retailer, Brand) returned <strong>uncertain at 0.65 confidence</strong>. This is not a disagreement between agents — it is a signal that cumulative risk across health claims, disclosure placement, and urgency framing is too high to auto-approve. Every open issue must be resolved by a human before this promotion goes live.</p>
+
+<hr>
+
+<h3>Top 3 Findings</h3>
+
+<p><strong>1. [BLOCKER] — `FTC.healthclaims`</strong></p>
+<p>The creative states *&quot;Made with whole grains&quot;* with no substantiation document on file. For a snack product, this phrasing implies a nutritional benefit and must be backed by competent scientific evidence plus FDA labeling compliance (≥51% whole grain by weight). This is the only hard blocker in the review and cannot be waived. Pull the product specification sheet and confirm the weight threshold before anything else moves forward.</p>
+
+<p><strong>2. [WARNING] — `FTC.16CFR255.5` / `AMAZON.INFLUENCER.disclosure` / `BRAND.INFLUENCER.disclosure`</strong></p>
+<p>Three separate agents flagged the same underlying problem: the paid partnership disclosure may not be visible enough, and the brand name is missing from it. The copy contains a placeholder — *&quot;paid partnership with [brand]&quot;* — rather than *&quot;paid partnership with Pringles.&quot;* Beyond the copy, no one has verified placement in the actual social and video assets. If the disclosure sits mid-caption, behind a &quot;more&quot; click, or appears after the first 10 seconds of video, it fails FTC&#x27;s clear-and-conspicuous standard. The actual creative files and influencer contract must be reviewed, not just the copy brief.</p>
+
+<p><strong>3. [WARNING] — `FTC.deceptiveurgency` / `BRAND.VOICE.tone`</strong></p>
+<p>The *&quot;two weeks only&quot;* urgency claim is acceptable for a genuine new-SKU launch, but it becomes deceptive if this product or an equivalent discount tier reappears within 90 days. Confirm in writing that this SKU has no prior promotional history and that no equivalent offer is planned before September 30, 2026.</p>
+
+<hr>
+
+<h3>Conflicts to Surface</h3>
+
+<p>There are no agent-vs.-agent rule conflicts in this review. The HUMAN_REVIEW verdict reflects <strong>cumulative uncertainty across all three domains simultaneously</strong> — FTC, Retailer, and Brand each landed at 0.65 confidence for overlapping but distinct reasons. The practical effect is the same: no single domain can independently clear this promotion, so human judgment is required across all three before launch.</p>
+
+<p>One additional flag worth noting: the $800K budget sits at 84% of the brand&#x27;s $1M mandatory escalation threshold. Per <code>BRAND.REVIEW.thresholds</code>, this triggers a required brand team and legal disclosure review regardless of the</p></div></section><section><h2>Conflicts <span class="count">1</span></h2><p class="section-sub">State-handoff routing surfaced these for human review.</p><div class="conflict"><div class="conflict-between">between ftc, retailer, brand</div><div class="conflict-desc">All agents (ftc, retailer, brand) returned uncertain. No rule domain could clear this with confidence; the HUMAN_REVIEW verdict reflects cumulative uncertainty across every check, not a between-agent disagreement.</div><div class="conflict-routing">Routing: reviewer must resolve every uncertain finding before approval</div></div></section><section><h2>Agent verdicts</h2><p class="section-sub">Each agent reasoned independently against its own ruleset.</p><div class="cards"><div class="card"><div class="card-header"><div class="card-title">ftc</div><div class="card-meta"><span class="tag uncertain">uncertain</span><span class="mono">conf 0.65</span></div></div><p class="card-summary">Promotion contains an unsubstantiated health claim (&#x27;whole grains&#x27;) and a potentially deceptive urgency statement (&#x27;two weeks only&#x27; on a new product); influencer disclosure placement is compliant in copy but requires verification on the actual social/video creative assets.</p><div class="section-label">Findings (6)</div><div class="findings"><div class="finding blocker"><span class="finding-meta">blocker</span><span class="finding-rule mono">FTC.healthclaims</span>Creative states &#x27;Made with whole grains&#x27; without substantiation. For a snack product, this claim may imply nutritional/health benefit and must be supported by competent scientific evidence and FDA labeling compliance (e.g., 51% whole grain by weight). No substantiation document provided.<span class="finding-fix">Suggested fix: Either remove the health-benefit implication, or provide FDA compliance documentation (nutrition facts panel, whole grain percentage) and third-party substantiation if the claim suggests disease-risk reduction.</span></div><div class="finding warning"><span class="finding-meta">warning</span><span class="finding-rule mono">FTC.deceptiveurgency</span>Copy states &#x27;two weeks only&#x27; urgency claim on a &#x27;New&#x27; product launch (2026-07-01). If this is a genuinely new SKU with no prior promotional history, the urgency framing is appropriate; however, if this product is re-launched or re-offered at the same discount tier within 90 days, the urgency claim becomes deceptive.<span class="finding-fix">Suggested fix: Confirm this is the product&#x27;s first promotional window. If the product will be offered again at similar discount levels within 90 days, remove &#x27;only&#x27; or replace with &#x27;limited quantity&#x27; if inventory-based.</span></div><div class="finding warning"><span class="finding-meta">warning</span><span class="finding-rule mono">FTC.16CFR255.5</span>Disclosure &#x27;paid partnership&#x27; is present in the creative_copy text string, but compliance depends on placement in actual social/video assets. If the disclosure appears only in a caption, after a long text block, or requires a &#x27;more&#x27; click before visibility, it violates the &#x27;clear and conspicuous&#x27; and &#x27;before engagement&#x27; requirements.<span class="finding-fix">Suggested fix: Verify that &#x27;paid partnership&#x27; or &#x27;#ad&#x27; appears at or near the start of the influencer post caption (not buried at the end) and is visible without clicking &#x27;more.&#x27; Provide screenshots of the final social/video creative for approval.</span></div><div class="finding info"><span class="finding-meta">info</span><span class="finding-rule mono">FTC.16CFR233.1</span>Promotion does not reference a &#x27;was&#x27; price or prior discount, so bona-fide prior price rules do not apply. 15% discount on a new product is compliant if the discount is genuinely available for the stated two-week window.<span class="finding-fix">Suggested fix: No action required if discount is honored for the full 2026-07-01 to 2026-07-14 window.</span></div><div class="finding info"><span class="finding-meta">info</span><span class="finding-rule mono">FTC.16CFR255.1</span>Creative references &#x27;@snackreviewer&#x27; as endorser but does not verify whether this influencer has actually used/tested the product or holds a genuine opinion. Assumption: @snackreviewer&#x27;s account is managed by brand or has undisclosed incentives beyond the paid partnership label.<span class="finding-fix">Suggested fix: Confirm @snackreviewer has independent voice, actually tested Pringles Multigrain, and would honestly recommend it. If scripted entirely by Pringles, disclose broader relationship (e.g., &#x27;partner account&#x27;).</span></div><div class="finding info"><span class="finding-meta">info</span><span class="finding-rule mono">Internal brand guideline conflict</span>Promotion budget ($800K) falls just below the brand&#x27;s stated $1M threshold for mandatory brand-team review. Notes indicate this is a borderline case that warrants escalation despite being under threshold.<span class="finding-fix">Suggested fix: Route to brand compliance team for final sign-off given proximity to review threshold and unresolved health-claim substantiation.</span></div></div></div><div class="card"><div class="card-header"><div class="card-title">retailer</div><div class="card-meta"><span class="tag uncertain">uncertain</span><span class="mono">conf 0.65</span></div></div><p class="card-summary">Promotion passes retailer budget and discount rules but FTC disclosure placement ambiguity and health-claim substantiation require human review before launch.</p><div class="section-label">Findings (6)</div><div class="findings"><div class="finding warning"><span class="finding-meta">warning</span><span class="finding-rule mono">AMAZON.INFLUENCER.disclosure</span>Paid partnership disclosure is present in copy (&#x27;paid partnership&#x27;), but placement may not meet FTC 16 CFR 255.5 standards. The disclosure appears mid-sentence in a single-line caption rather than in the first 3 lines as a distinct, prominent element. For social/video channels, FTC guidance typically requires the disclosure to be unavoidable on first view.<span class="finding-fix">Suggested fix: Restructure caption to place &#x27;#paidpartnership&#x27; or &#x27;Paid Partnership&#x27; as the first line of copy, before product description. For video content, confirm verbal disclosure occurs in first 15 seconds.</span></div><div class="finding warning"><span class="finding-meta">warning</span><span class="finding-rule mono">AMAZON.HEALTHCLAIMS.food</span>Copy claims &#x27;Made with whole grains&#x27; without evidence of corresponding Amazon Nutrition Facts data in the listing. AMAZON.HEALTHCLAIMS.food requires &#x27;whole grain&#x27; claims to be backed by Amazon Nutrition Facts data.<span class="finding-fix">Suggested fix: Confirm that the product listing (PRINGLES-MULTIGRAIN-5.5oz) has complete, verified Nutrition Facts showing whole grain content on Amazon before launch, or remove the health positioning from promotional copy.</span></div><div class="finding warning"><span class="finding-meta">warning</span><span class="finding-rule mono">AMAZON.CREATIVE.brand_clarity</span>Brand and product name do appear (&#x27;Pringles Multigrain&#x27;), but the rule requires them in the first line of headline copy or dominant visual element. The creative copy is a single sentence with brand/product in the opening—this is compliant, but if the actual ad creative (social/video assets) has a different visual hierarchy, clarification is needed.<span class="finding-fix">Suggested fix: Confirm that paid social and video creative assets display &#x27;Pringles Multigrain&#x27; prominently in the first visual frame or first 3 seconds of video.</span></div><div class="finding info"><span class="finding-meta">info</span><span class="finding-rule mono">AMAZON.PROMOTION.minimum_spend</span>Budget of $800K significantly exceeds the $5K Sponsored Products minimum spend for the primary channel. No blocker, but note that video/social spend at this scale should be tagged for vendor manager review per policy guidance.<span class="finding-fix">Suggested fix: No action required; flagging for internal tracking that this is a high-spend, influencer-driven campaign.</span></div><div class="finding info"><span class="finding-meta">info</span><span class="finding-rule mono">AMAZON.PROMOTION.discount_cap</span>15% discount is well within the 70% cap and reflects a genuine reduction. Discount copy does not conflate with Subscribe-and-Save. Compliant.<span class="finding-fix">Suggested fix: None.</span></div><div class="finding warning"><span class="finding-meta">warning</span><span class="finding-rule mono">AMAZON.CATEGORY.restricted</span>Pringles Multigrain is a standard snack product, not in a restricted category (not a dietary supplement, weight-loss product, pet food, or baby formula). However, the health positioning (&#x27;whole grains&#x27;) may trigger additional scrutiny if Amazon&#x27;s internal policy flags multigrain positioning as wellness-adjacent.<span class="finding-fix">Suggested fix: Confirm with Amazon vendor manager that multigrain snack positioning does not require pre-approval under AMAZON.CATEGORY.restricted or additional AMAZON.HEALTHCLAIMS.food documentation.</span></div></div></div><div class="card"><div class="card-header"><div class="card-title">brand</div><div class="card-meta"><span class="tag uncertain">uncertain</span><span class="mono">conf 0.65</span></div></div><p class="card-summary">Promotion sits within influencer-review threshold ($800K) and requires human review per brand guidelines; disclosure placement clarity needs verification against FTC standards.</p><div class="section-label">Findings (6)</div><div class="findings"><div class="finding warning"><span class="finding-meta">warning</span><span class="finding-rule mono">BRAND.REVIEW.thresholds</span>Budget of $800K places this influencer-driven campaign within the $500K–$1M band (84% of upper threshold), triggering mandatory brand team + legal disclosure review. Promotion is not auto-approvable; human review required.<span class="finding-fix">Suggested fix: Route to brand team and legal for disclosure compliance audit before launch.</span></div><div class="finding warning"><span class="finding-meta">warning</span><span class="finding-rule mono">BRAND.INFLUENCER.disclosure</span>Creative copy contains &#x27;[paid partnership with [brand]]&#x27; placeholder text rather than the actual brand name. Disclosure reads as &#x27;paid partnership&#x27; without explicit brand mention, which may not meet the guideline requirement of &#x27;[paid partnership with Pringles]&#x27; or &#x27;#ad&#x27; + brand handle.<span class="finding-fix">Suggested fix: Revise copy to read: &#x27;As featured by @snackreviewer (paid partnership with Pringles)&#x27; or &#x27;@snackreviewer #ad @Pringles&#x27;.</span></div><div class="finding info"><span class="finding-meta">info</span><span class="finding-rule mono">BRAND.CLAIMS.approved_positioning</span>Claim &#x27;Made with whole grains&#x27; is permissible under approved positioning language, provided the Multigrain SKU contains ≥51% whole grain by weight. Verify product specification before final approval.<span class="finding-fix">Suggested fix: Confirm PRINGLES-MULTIGRAIN-5.5oz meets whole grain threshold in product database.</span></div><div class="finding info"><span class="finding-meta">info</span><span class="finding-rule mono">BRAND.VOICE.tone</span>Copy uses &#x27;for two weeks only&#x27; which borders on urgency language; however, it is factually descriptive of the promotion window rather than manipulative (&#x27;act now or miss out&#x27;). Tone is acceptable but leans toward the urgency edge.<span class="finding-fix">Suggested fix: Optional: soften to &#x27;available for two weeks&#x27; if tighter tone compliance is desired.</span></div><div class="finding info"><span class="finding-meta">info</span><span class="finding-rule mono">BRAND.RETAILER.exclusivity_program</span>Promotion runs July 1–14, 2026 on Amazon with 15% discount. No Walmart Memorial Day (late May) or Black Friday (November) exclusivity window conflict detected. Parallel promotion eligibility check passed.<span class="finding-fix">Suggested fix: No action required on exclusivity.</span></div><div class="finding warning"><span class="finding-meta">warning</span><span class="finding-rule mono">BRAND.INFLUENCER.disclosure</span>Guidelines require verbal disclosure within first 10 seconds of video content and confirmation that influencer has tasted/used the product. Creative copy provided does not document these details; video assets and influencer contract documentation must be reviewed separately.<span class="finding-fix">Suggested fix: Request video storyboard and influencer attestation form confirming product trial before legal sign-off.</span></div></div></div></div></section><div class="footer"><span>Generated by <code>cpg-compliance-bot</code></span><span class="dot"></span><span>Multi-agent compliance review for CPG promotions</span><span class="dot"></span><span>LangGraph orchestration, Claude Haiku per agent, Claude Sonnet for memo</span></div></div></body></html>

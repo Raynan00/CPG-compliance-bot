@@ -1,0 +1,16 @@
+{
+  "promotion_id": "PRINGLES-FAKE-WAS-NOW-2026-002",
+  "brand": "Pringles",
+  "parent_company": "Kellanova",
+  "product_skus": ["PRINGLES-LIMITED-EDITION-7oz"],
+  "retailer": "walmart",
+  "discount_pct": null,
+  "discount_amount_usd": 2.00,
+  "start_date": "2026-06-01",
+  "end_date": "2026-06-07",
+  "budget_usd": 500000,
+  "channels": ["display", "social"],
+  "creative_copy": "WAS $5.99! NOW ONLY $3.99! Limited time! Best deal of the year! Doctors recommend Pringles for healthy snacking. Buy now before this offer disappears forever!",
+  "landing_url": "https://www.walmart.com/ip/pringles-limited/67890",
+  "notes": "FTC pricing violation: the $5.99 'was' price is not the bona fide prior price (item launched at $4.49). Also contains a baseless health claim ('doctors recommend') and a deceptive urgency claim ('disappears forever') for a regular promo."
+}

@@ -1,0 +1,16 @@
+{
+  "promotion_id": "PRINGLES-SUMMER-2026-001",
+  "brand": "Pringles",
+  "parent_company": "Kellanova",
+  "product_skus": ["PRINGLES-ORIGINAL-5.5oz"],
+  "retailer": "walmart",
+  "discount_pct": 20.0,
+  "discount_amount_usd": null,
+  "start_date": "2026-07-15",
+  "end_date": "2026-07-22",
+  "budget_usd": 210000,
+  "channels": ["display", "social"],
+  "creative_copy": "Headline: 20% off Pringles Original 5.5oz at Walmart.\nBody: Save 20% on Pringles Original 5.5oz cans at Walmart from July 15-22, 2026. Limit 12 per customer.",
+  "landing_url": "https://www.walmart.com/cp/pringles/12345",
+  "notes": "Standard summer mid-week promo. July 15-22 does not overlap any Walmart exclusive window (Memorial Day, Independence Day week, back-to-school launch, or Black Friday). Display + social only, submitted ~60 days before launch — well above 14-business-day lead time. Budget $210K clears Walmart's $200K cross-channel minimum and sits below brand's $225K within-10% flag zone, so brand manager approval only. Headline (51 chars) and body (130 chars) both within Walmart's 90/250-character limits."
+}
